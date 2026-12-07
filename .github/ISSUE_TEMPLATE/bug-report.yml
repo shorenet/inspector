@@ -1,0 +1,38 @@
+name: Bug report
+description: Something in Shorenet Inspector does not work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public.** Never paste captures, keys, keylogs or decrypted content here, in a comment or in an attachment. Report a security problem privately instead (see SECURITY.md).
+  - type: checkboxes
+    id: no-sensitive-data
+    attributes:
+      label: Before you submit
+      options:
+        - label: This issue contains no captures, keys, keylogs or decrypted content.
+          required: true
+  - type: input
+    id: version
+    attributes:
+      label: Inspector version
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system and version
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what you saw instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
